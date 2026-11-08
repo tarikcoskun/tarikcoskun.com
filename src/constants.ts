@@ -39,7 +39,7 @@ export const socials: SocialLink[] = [
 	},
 	{
 		label: "Email",
-		href: "mailto:contact@tarikcoskun.com",
+		href: "mailto:tarikcskun@gmail.com",
 		icon: "mdi:at",
 	},
 ]
